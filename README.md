@@ -1,8 +1,11 @@
 # NASA outgassing database: which spacecraft materials fail in vacuum
 
+Write-up on Medium: *I Analyzed 12,852 NASA Outgassing Tests in Python. Fewer Than Half Passed.* (link to be added once published)
+
 Exploratory analysis of NASA Goddard's public Outgassing Database (ASTM E595 test results).
 
 - `nasa_outgassing_eda.ipynb`: full analysis, executed, with outputs
+- `snippets.py`: the four code blocks from the Medium article as one script (`python snippets.py`)
 - `data/outgassing_db.csv`: the data, as downloaded from data.gov ("Outgassing Db", NASA). U.S. Government work.
   Source: https://data.nasa.gov/docs/legacy/Outgassing_Db/Outgassing_Db_rows.csv
 - `figures/`: the two charts used in the write-up
